@@ -1,0 +1,128 @@
+{
+  "id": "20261203-0539-5sdp",
+  "created": "2026-12-03T05:49:25+00:00",
+  "topic": "brushing teeth and morning routine",
+  "title": "Morning Smile",
+  "tags": [
+    "morning routine",
+    "brushing teeth",
+    "kids song",
+    "toddler learning",
+    "good habits",
+    "health",
+    "hygiene",
+    "children's music",
+    "education"
+  ],
+  "yt_description": "Teach your little ones about the importance of brushing teeth in the morning. This song encourages kids to start their day with a healthy habit. Learn with our friendly characters!\n\n🎵 Morning Smile\n\nWake up\nIt's morning\nLet's go\n\nBrush teeth\nClean and bright\nEvery day\n\nBrushing teeth\nIs fun to do\nEvery morning\n\nBrushing teeth\nIs fun to do\nEvery morning\n\nBye bye\nSee you soon\nSmile big\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #morningroutine #brushingteeth #kidssong",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Wake up",
+        "It's morning",
+        "Let's go"
+      ],
+      "caption": "MORNING",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "home"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "Brush teeth",
+        "Clean and bright",
+        "Every day"
+      ],
+      "caption": "TOOTHBRUSH",
+      "cast": [
+        {
+          "name": "Lulu",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "toothbrush"
+        }
+      ],
+      "set": "bathroom"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Brushing teeth",
+        "Is fun to do",
+        "Every morning"
+      ],
+      "caption": "SMILE",
+      "cast": [
+        {
+          "name": "Bo",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "toothbrush"
+        }
+      ],
+      "set": "playground"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Brushing teeth",
+        "Is fun to do",
+        "Every morning"
+      ],
+      "caption": "SMILE",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        },
+        {
+          "name": "Lulu",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "toothbrush"
+        }
+      ],
+      "set": "playground"
+    },
+    {
+      "name": "Outro",
+      "seconds": 8.0,
+      "lines": [
+        "Bye bye",
+        "See you soon",
+        "Smile big"
+      ],
+      "caption": "BYE",
+      "cast": [
+        {
+          "name": "Bo",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "home"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAANwaxEC5dchltvosJFVTr-D8malNPwAAgW1AAJ4KIlI5uYnmks3-Pk9BA",
+  "telegram_message_id": 112
+}
