@@ -1,0 +1,163 @@
+{
+  "id": "20261204-0623-qsv5",
+  "created": "2026-12-04T06:33:56+00:00",
+  "topic": "weather (sun, rain, wind, snow)",
+  "title": "Sunny Rainy Day",
+  "tags": [
+    "weather",
+    "sun",
+    "rain",
+    "wind",
+    "snow",
+    "kids song",
+    "toddler learning",
+    "education",
+    "children's music",
+    "nursery rhyme"
+  ],
+  "yt_description": "Learn about different types of weather with Pip. This song teaches toddlers about sun, rain, wind, and snow in a fun and engaging way. Sing along and explore the world of weather with us!\n\n🎵 Sunny Rainy Day\n\nHello\nI'm Pip\nLet's play\n\nSun is shining\nRain is falling\nWind is blowing\n\nWeather, weather\nAll around\nSun, rain, wind, snow\n\nSnow is falling\nWinter is here\nLet's play\n\nWeather, weather\nAll around\nSun, rain, wind, snow\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #weather #sun #rain",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Hello",
+        "I'm Pip",
+        "Let's play"
+      ],
+      "caption": "SUN",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [
+        {
+          "kind": "sun",
+          "color": "yellow"
+        }
+      ],
+      "set": "playground",
+      "scene": "a sunny playground with a yellow sun and green grass"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "Sun is shining",
+        "Rain is falling",
+        "Wind is blowing"
+      ],
+      "caption": "RAIN",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "umbrella",
+          "color": "blue"
+        }
+      ],
+      "set": "hill",
+      "scene": "a rainy hill with a blue umbrella and gray clouds"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Weather, weather",
+        "All around",
+        "Sun, rain, wind, snow"
+      ],
+      "caption": "WEATHER",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        },
+        {
+          "name": "Lulu",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "sun",
+          "color": "yellow"
+        },
+        {
+          "kind": "cloud",
+          "color": "white"
+        }
+      ],
+      "set": "farm",
+      "scene": "a farm with a yellow sun, white clouds, and a red barn"
+    },
+    {
+      "name": "Verse 2",
+      "seconds": 8.0,
+      "lines": [
+        "Snow is falling",
+        "Winter is here",
+        "Let's play"
+      ],
+      "caption": "SNOW",
+      "cast": [
+        {
+          "name": "Bo",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "snowflake",
+          "color": "white"
+        }
+      ],
+      "set": "snow",
+      "scene": "a snowy field with white snowflakes and a blue sky"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Weather, weather",
+        "All around",
+        "Sun, rain, wind, snow"
+      ],
+      "caption": "WEATHER",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "jumping"
+        },
+        {
+          "name": "Lulu",
+          "pose": "jumping"
+        },
+        {
+          "name": "Bo",
+          "pose": "jumping"
+        }
+      ],
+      "props": [
+        {
+          "kind": "sun",
+          "color": "yellow"
+        },
+        {
+          "kind": "cloud",
+          "color": "white"
+        }
+      ],
+      "set": "playground",
+      "scene": "a playground with a yellow sun, white clouds, and a green slide"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAANyaxJe1E8CMm75fZvGI3FcwS-kUaIAAii1AAKr1JFI8oGP29wPacM9BA",
+  "telegram_message_id": 114
+}
