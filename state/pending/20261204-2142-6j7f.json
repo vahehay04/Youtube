@@ -1,0 +1,134 @@
+{
+  "id": "20261204-2142-6j7f",
+  "created": "2026-12-04T21:52:13+00:00",
+  "topic": "body parts (head, shoulders, hands, feet)",
+  "title": "Body Fun",
+  "tags": [
+    "body parts",
+    "kids song",
+    "learn with Pip",
+    "toddler education",
+    "children's music",
+    "fun learning",
+    "Pip and friends",
+    "early education",
+    "simple songs"
+  ],
+  "yt_description": "Learn body parts with Pip and friends. This song teaches young children to identify and name different body parts in a fun way. It's a great introduction to basic anatomy for toddlers.\n\n🎵 Body Fun\n\nHi friends\nLet's play\nWith Pip today\n\nHead on top\nShoulders strong\nHands to clap\n\nBody parts\nFun to learn\nEvery single day\n\nFeet on ground\nHands to play\nHead held high\n\nBye friends\nSee you soon\nWith Pip again\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #bodyparts #kidssong #learnwithPip",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Hi friends",
+        "Let's play",
+        "With Pip today"
+      ],
+      "caption": "HEAD",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "playground"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "Head on top",
+        "Shoulders strong",
+        "Hands to clap"
+      ],
+      "caption": "SHOULDERS",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "hands",
+          "n": "2"
+        }
+      ],
+      "set": "playground"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Body parts",
+        "Fun to learn",
+        "Every single day"
+      ],
+      "caption": "BODY",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        },
+        {
+          "name": "Lulu",
+          "pose": "dancing"
+        }
+      ],
+      "props": [],
+      "set": "playground"
+    },
+    {
+      "name": "Verse 2",
+      "seconds": 9.0,
+      "lines": [
+        "Feet on ground",
+        "Hands to play",
+        "Head held high"
+      ],
+      "caption": "FEET",
+      "cast": [
+        {
+          "name": "Bo",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "feet",
+          "n": "2"
+        }
+      ],
+      "set": "playground"
+    },
+    {
+      "name": "Outro",
+      "seconds": 9.0,
+      "lines": [
+        "Bye friends",
+        "See you soon",
+        "With Pip again"
+      ],
+      "caption": "BYE",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        },
+        {
+          "name": "Lulu",
+          "pose": "waving"
+        },
+        {
+          "name": "Bo",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "playground"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAANzaxM2DSQe2bPeUeGjPTSGQt-1jnYAAufFAAKr1JlIQZ4Z_t4LGN89BA",
+  "telegram_message_id": 115
+}
