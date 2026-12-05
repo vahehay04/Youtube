@@ -1,0 +1,141 @@
+{
+  "id": "20261205-2133-7sum",
+  "created": "2026-12-05T21:44:27+00:00",
+  "topic": "animal sounds on the farm",
+  "title": "Farm Friends Sounds",
+  "tags": [
+    "farm animals",
+    "animal sounds",
+    "kids songs",
+    "nursery rhymes",
+    "toddler learning",
+    "educational music",
+    "childrens music",
+    "farm sounds",
+    "animal noises"
+  ],
+  "yt_description": "Join Pip and friends on the farm to learn animal sounds. This song teaches children to identify and imitate different farm animal sounds, promoting auditory development and language skills. By singing along, kids will have fun while learning about the unique sounds of farm animals.\n\n🎵 Farm Friends Sounds\n\nHello\nFriends\nOn farm\n\nCow says moo\nPig says oink\n\nFarm sounds fun\nAnimal sounds\nEvery day\n\nSheep says baa\nHorse says neigh\n\nFarm sounds fun\nAnimal sounds\nBye friends\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #farmanimals #animalsounds #kidssongs",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Hello",
+        "Friends",
+        "On farm"
+      ],
+      "caption": "FARM",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "farm"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "Cow says moo",
+        "Pig says oink"
+      ],
+      "caption": "MOO OINK",
+      "cast": [
+        {
+          "name": "Lulu",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "cow",
+          "color": "brown"
+        },
+        {
+          "kind": "pig",
+          "color": "pink"
+        }
+      ],
+      "set": "farm with a cow and a pig"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Farm sounds fun",
+        "Animal sounds",
+        "Every day"
+      ],
+      "caption": "FARM SOUNDS",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        },
+        {
+          "name": "Bo",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "chick",
+          "color": "yellow"
+        }
+      ],
+      "set": "sunny farm with a red barn and yellow chicks"
+    },
+    {
+      "name": "Verse 2",
+      "seconds": 8.0,
+      "lines": [
+        "Sheep says baa",
+        "Horse says neigh"
+      ],
+      "caption": "BAA NEIGH",
+      "cast": [
+        {
+          "name": "Lulu",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "sheep",
+          "color": "white"
+        },
+        {
+          "kind": "horse",
+          "color": "brown"
+        }
+      ],
+      "set": "green farm with a sheep and a horse"
+    },
+    {
+      "name": "Chorus and Outro",
+      "seconds": 10.0,
+      "lines": [
+        "Farm sounds fun",
+        "Animal sounds",
+        "Bye friends"
+      ],
+      "caption": "FARM FRIENDS",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        },
+        {
+          "name": "Bo",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "farm with friends waving goodbye"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAAN1axSFu_rF2des7kE-fzMIGpd8xcIAAteeAALPzKlI_nojHdHnhgc9BA",
+  "telegram_message_id": 117
+}
