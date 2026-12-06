@@ -1,0 +1,173 @@
+{
+  "id": "20261206-1444-xhug",
+  "created": "2026-12-06T14:54:49+00:00",
+  "topic": "sharing toys with friends",
+  "title": "Toys for Friends",
+  "tags": [
+    "sharing",
+    "toys",
+    "friends",
+    "social skills",
+    "kindness",
+    "children",
+    "toddlers",
+    "preschool",
+    "learning"
+  ],
+  "yt_description": "Learn to share toys with friends and have fun together. This song teaches social skills and kindness to others. Sharing is caring!\n\n🎵 Toys for Friends\n\nPip is here\nWith a toy\nTo share\n\nLulu has blocks\nBo has a car\nWe can share\n\nToys for friends\nWe can share\nEveryone plays\n\nToys for friends\nWe can share\nEveryone plays\n\nBye for now\nShare and play\nWith friends\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #sharing #toys #friends",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Pip is here",
+        "With a toy",
+        "To share"
+      ],
+      "caption": "SHARE",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [
+        {
+          "kind": "ball",
+          "color": "red"
+        }
+      ],
+      "set": "playground",
+      "scene": "a sunny playground with a swing and a slide"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "Lulu has blocks",
+        "Bo has a car",
+        "We can share"
+      ],
+      "caption": "FRIENDS",
+      "cast": [
+        {
+          "name": "Lulu",
+          "pose": "standing"
+        },
+        {
+          "name": "Bo",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "blocks",
+          "n": "5"
+        },
+        {
+          "kind": "car",
+          "color": "blue"
+        }
+      ],
+      "set": "playground",
+      "scene": "a playground with a sandbox and a few toys"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Toys for friends",
+        "We can share",
+        "Everyone plays"
+      ],
+      "caption": "TOYS",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        },
+        {
+          "name": "Lulu",
+          "pose": "dancing"
+        },
+        {
+          "name": "Bo",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "teddy",
+          "color": "brown"
+        }
+      ],
+      "set": "playground",
+      "scene": "a happy playground with many toys and friends playing"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Toys for friends",
+        "We can share",
+        "Everyone plays"
+      ],
+      "caption": "FRIENDS",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "jumping"
+        },
+        {
+          "name": "Lulu",
+          "pose": "jumping"
+        },
+        {
+          "name": "Bo",
+          "pose": "jumping"
+        }
+      ],
+      "props": [
+        {
+          "kind": "ball",
+          "color": "red"
+        },
+        {
+          "kind": "blocks",
+          "n": "3"
+        }
+      ],
+      "set": "playground",
+      "scene": "a playground with a big tree and a few kids playing"
+    },
+    {
+      "name": "Outro",
+      "seconds": 8.0,
+      "lines": [
+        "Bye for now",
+        "Share and play",
+        "With friends"
+      ],
+      "caption": "BYE",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        },
+        {
+          "name": "Lulu",
+          "pose": "waving"
+        },
+        {
+          "name": "Bo",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "playground",
+      "scene": "a sunny playground with a few kids waving goodbye"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAAN2axV3OKyfCU_SP6VpKdsgQi0kZbAAAlOnAALPzLFIXZgdRZRBnEI9BA",
+  "telegram_message_id": 118
+}
