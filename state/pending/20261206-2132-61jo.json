@@ -1,0 +1,127 @@
+{
+  "id": "20261206-2132-61jo",
+  "created": "2026-12-06T21:41:58+00:00",
+  "topic": "washing hands before eating",
+  "title": "Wash Hands Song",
+  "tags": [
+    "hand washing",
+    "hygiene",
+    "kids song",
+    "toddler learning",
+    "health habits",
+    "cleanliness",
+    "children's education",
+    "early learning",
+    "nursery rhyme"
+  ],
+  "yt_description": "Learn to wash hands before eating with Pip. Washing hands is an important habit for kids to stay healthy. This fun song teaches the basics of hand washing in a simple and catchy way.\n\n🎵 Wash Hands Song\n\nHello\nFriends\nLet's\n\nWash hands\nBefore eat\nClean hands\n\nRub hands\nClean hands\nEvery day\n\nRub hands\nClean hands\nEvery day\n\nBye\nFriends\nClean\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #handwashing #hygiene #kidssong",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Hello",
+        "Friends",
+        "Let's"
+      ],
+      "caption": "WASH",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [
+        {
+          "kind": "soap",
+          "color": "blue"
+        }
+      ],
+      "set": "home",
+      "scene": "a bathroom with a sink and a mirror"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "Wash hands",
+        "Before eat",
+        "Clean hands"
+      ],
+      "caption": "SOAP",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "soap",
+          "color": "blue"
+        }
+      ],
+      "set": "home",
+      "scene": "a bathroom with a sink and a mirror"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Rub hands",
+        "Clean hands",
+        "Every day"
+      ],
+      "caption": "CLEAN",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        }
+      ],
+      "props": [],
+      "set": "home",
+      "scene": "a happy and healthy kitchen"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Rub hands",
+        "Clean hands",
+        "Every day"
+      ],
+      "caption": "CLEAN",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        }
+      ],
+      "props": [],
+      "set": "home",
+      "scene": "a happy and healthy kitchen"
+    },
+    {
+      "name": "Outro",
+      "seconds": 8.0,
+      "lines": [
+        "Bye",
+        "Friends",
+        "Clean"
+      ],
+      "caption": "BYE",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "home",
+      "scene": "a bathroom with a sink and a mirror"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAAN3axXWpoTJGB2ovyE-jc1MwdU7HicAAve4AAKdFbFIsU6D2_DNo-I9BA",
+  "telegram_message_id": 119
+}
