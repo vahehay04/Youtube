@@ -1,0 +1,137 @@
+{
+  "id": "20261207-1745-wr0a",
+  "created": "2026-12-07T17:54:52+00:00",
+  "topic": "feelings (happy, sad, sleepy, surprised) and being kind",
+  "title": "Feelings Friends",
+  "tags": [
+    "feelings",
+    "emotions",
+    "kindness",
+    "toddler",
+    "preschool",
+    "social skills",
+    "friendship",
+    "Pip",
+    "Lulu",
+    "Bo"
+  ],
+  "yt_description": "Teach your toddler about different feelings and being kind to others. This song helps little ones recognize and express their emotions in a healthy way. With Pip and friends, your child will learn to identify happy, sad, sleepy, and surprised feelings.\n\n🎵 Feelings Friends\n\nHello\nFriends\nLet's play\n\nI'm happy\nI'm sad\nI'm sleepy\n\nWe're friends\nWe care\nWe share\n\nI'm surprised\nI'm happy\nI'm friends\n\nWe're friends\nWe care\nWe share\nBye friends\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #feelings #emotions #kindness",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Hello",
+        "Friends",
+        "Let's play"
+      ],
+      "caption": "HAPPY",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "playground"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "I'm happy",
+        "I'm sad",
+        "I'm sleepy"
+      ],
+      "caption": "SAD",
+      "cast": [
+        {
+          "name": "Lulu",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "teddy",
+          "color": "brown"
+        }
+      ],
+      "set": "home"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "We're friends",
+        "We care",
+        "We share"
+      ],
+      "caption": "KIND",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        },
+        {
+          "name": "Bo",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "heart",
+          "color": "red"
+        }
+      ],
+      "set": "picnic"
+    },
+    {
+      "name": "Verse 2",
+      "seconds": 8.0,
+      "lines": [
+        "I'm surprised",
+        "I'm happy",
+        "I'm friends"
+      ],
+      "caption": "SURPRISED",
+      "cast": [
+        {
+          "name": "Lulu",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "balloon",
+          "color": "blue"
+        }
+      ],
+      "set": "playground"
+    },
+    {
+      "name": "Chorus and Outro",
+      "seconds": 10.0,
+      "lines": [
+        "We're friends",
+        "We care",
+        "We share",
+        "Bye friends"
+      ],
+      "caption": "FRIENDS",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        },
+        {
+          "name": "Bo",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "playground"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAAN4axby7B-w9lsJWbeKyVzubZEsEDcAAuGsAAKdFblIIYa3s_d-4no9BA",
+  "telegram_message_id": 120
+}
