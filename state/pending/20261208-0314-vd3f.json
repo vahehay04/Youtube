@@ -1,0 +1,175 @@
+{
+  "id": "20261208-0314-vd3f",
+  "created": "2026-12-08T03:23:58+00:00",
+  "topic": "letters A, B, C with words that start with them",
+  "title": "ABC Fun Time",
+  "tags": [
+    "letters",
+    "ABC",
+    "alphabet",
+    "learning",
+    "kids",
+    "education",
+    "fun",
+    "songs",
+    "nursery",
+    "rhymes"
+  ],
+  "yt_description": "Learn the letters A, B, and C with Pip. Recognize words that start with these letters. Sing and dance along!\n\n🎵 ABC Fun Time\n\nHello\nI'm Pip\nLet's learn\n\nA is for Apple\nB is for Ball\nC is for Cat\n\nA, B, C\nFun to learn\nCome and see\n\nA, B, C\nFun to learn\nCome and see\n\nBye\nI'm Pip\nLearned ABC\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #letters #ABC #alphabet",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Hello",
+        "I'm Pip",
+        "Let's learn"
+      ],
+      "caption": "A",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [
+        {
+          "kind": "letter",
+          "color": "red",
+          "n": "1"
+        }
+      ],
+      "set": "playground",
+      "scene": "a sunny playground with a big red letter A"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "A is for Apple",
+        "B is for Ball",
+        "C is for Cat"
+      ],
+      "caption": "APPLE",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "apple",
+          "color": "red"
+        },
+        {
+          "kind": "ball",
+          "color": "blue"
+        },
+        {
+          "kind": "cat",
+          "color": "grey"
+        }
+      ],
+      "set": "picnic",
+      "scene": "a picnic with an apple, a blue ball, and a grey cat"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "A, B, C",
+        "Fun to learn",
+        "Come and see"
+      ],
+      "caption": "ABC",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "letter",
+          "color": "red",
+          "n": "1"
+        },
+        {
+          "kind": "letter",
+          "color": "blue",
+          "n": "2"
+        },
+        {
+          "kind": "letter",
+          "color": "green",
+          "n": "3"
+        }
+      ],
+      "set": "playground",
+      "scene": "a sunny playground with big red, blue, and green letters"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "A, B, C",
+        "Fun to learn",
+        "Come and see"
+      ],
+      "caption": "ABC",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "letter",
+          "color": "red",
+          "n": "1"
+        },
+        {
+          "kind": "letter",
+          "color": "blue",
+          "n": "2"
+        },
+        {
+          "kind": "letter",
+          "color": "green",
+          "n": "3"
+        }
+      ],
+      "set": "playground",
+      "scene": "a sunny playground with big red, blue, and green letters"
+    },
+    {
+      "name": "Outro",
+      "seconds": 8.0,
+      "lines": [
+        "Bye",
+        "I'm Pip",
+        "Learned ABC"
+      ],
+      "caption": "C",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [
+        {
+          "kind": "letter",
+          "color": "green",
+          "n": "3"
+        }
+      ],
+      "set": "playground",
+      "scene": "a sunny playground with a big green letter C"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAAN5axd4Tfyh1IzCKbckUpO4RdnlhAkAAhipAAKdFcFI7QQqJXv7Y2Q9BA",
+  "telegram_message_id": 121
+}
