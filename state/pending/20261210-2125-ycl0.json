@@ -1,0 +1,137 @@
+{
+  "id": "20261210-2125-ycl0",
+  "created": "2026-12-10T21:33:25+00:00",
+  "topic": "helping clean up toys",
+  "title": "Toys Away",
+  "tags": [
+    "clean up",
+    "toys",
+    "responsibility",
+    "organization",
+    "kids song",
+    "toddler learning",
+    "children's music",
+    "educational song"
+  ],
+  "yt_description": "Teach your child the importance of cleaning up toys with this fun song. Help develop their sense of responsibility and organization skills. Sing along with our friends!\n\n🎵 Toys Away\n\nLet's\nclean\nup\n\nBlocks\naway\nnow\n\nClean\nup\nevery\nday\n\nClean\nup\nevery\nday\n\nAll\ndone\nnow\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #cleanup #toys #responsibility",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Let's",
+        "clean",
+        "up"
+      ],
+      "caption": "TOYS",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [
+        {
+          "kind": "teddy",
+          "n": "1"
+        }
+      ],
+      "set": "home",
+      "scene": "a room with toys on the floor"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "Blocks",
+        "away",
+        "now"
+      ],
+      "caption": "BLOCKS",
+      "cast": [
+        {
+          "name": "Lulu",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "blocks",
+          "n": "3"
+        }
+      ],
+      "set": "home",
+      "scene": "a room with blocks on a table"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Clean",
+        "up",
+        "every",
+        "day"
+      ],
+      "caption": "CLEAN UP",
+      "cast": [
+        {
+          "name": "Bo",
+          "pose": "dancing"
+        }
+      ],
+      "props": [],
+      "set": "home",
+      "scene": "a clean and tidy room"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Clean",
+        "up",
+        "every",
+        "day"
+      ],
+      "caption": "CLEAN UP",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "jumping"
+        },
+        {
+          "name": "Lulu",
+          "pose": "dancing"
+        }
+      ],
+      "props": [],
+      "set": "home",
+      "scene": "a clean and tidy room"
+    },
+    {
+      "name": "Outro",
+      "seconds": 8.0,
+      "lines": [
+        "All",
+        "done",
+        "now"
+      ],
+      "caption": "DONE",
+      "cast": [
+        {
+          "name": "Bo",
+          "pose": "waving"
+        }
+      ],
+      "props": [
+        {
+          "kind": "teddy",
+          "n": "1"
+        }
+      ],
+      "set": "home",
+      "scene": "a room with all toys put away"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAAN-axsapTw5XzpMRcIH1qV_znY0O6QAAgquAAL4CdlI0IK-Nn2E_BQ9BA",
+  "telegram_message_id": 126
+}
