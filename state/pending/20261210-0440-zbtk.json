@@ -1,0 +1,136 @@
+{
+  "id": "20261210-0440-zbtk",
+  "created": "2026-12-10T04:51:03+00:00",
+  "topic": "big and small, up and down (opposites)",
+  "title": "Big and Small Friends",
+  "tags": [
+    "big and small",
+    "opposites",
+    "up and down",
+    "kids song",
+    "toddler learning",
+    "preschool education",
+    "friendship",
+    "Pip",
+    "Lulu",
+    "Bo"
+  ],
+  "yt_description": "Learn about big and small, up and down with Pip and friends. This fun song teaches opposites in a simple way. Encourage your child to sing along and dance with the characters.\n\n🎵 Big and Small Friends\n\nHello\nFriends\nLet's play\n\nBig sun\nUp high\nSmall star\n\nBig and small\nUp and down\nFriends all around\n\nSmall ball\nDown low\nBig block\n\nBig and small\nUp and down\nFriends all around\nBye friends\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #bigandsmall #opposites #upanddown",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Hello",
+        "Friends",
+        "Let's play"
+      ],
+      "caption": "BIG",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "playground"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "Big sun",
+        "Up high",
+        "Small star"
+      ],
+      "caption": "UP",
+      "cast": [
+        {
+          "name": "Lulu",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "sun",
+          "color": "yellow"
+        }
+      ],
+      "set": "hill"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Big and small",
+        "Up and down",
+        "Friends all around"
+      ],
+      "caption": "BIG SMALL",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        },
+        {
+          "name": "Bo",
+          "pose": "dancing"
+        }
+      ],
+      "props": [],
+      "set": "playground"
+    },
+    {
+      "name": "Verse 2",
+      "seconds": 8.0,
+      "lines": [
+        "Small ball",
+        "Down low",
+        "Big block"
+      ],
+      "caption": "DOWN",
+      "cast": [
+        {
+          "name": "Bo",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "ball",
+          "color": "red"
+        }
+      ],
+      "set": "sandbox"
+    },
+    {
+      "name": "Chorus and Outro",
+      "seconds": 10.0,
+      "lines": [
+        "Big and small",
+        "Up and down",
+        "Friends all around",
+        "Bye friends"
+      ],
+      "caption": "BIG SMALL",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        },
+        {
+          "name": "Lulu",
+          "pose": "waving"
+        },
+        {
+          "name": "Bo",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "playground"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAAN9axovt1DSO7MhMtXXPj7wLcroNloAAr2lAAL4CdFIWtCvJIz1CrA9BA",
+  "telegram_message_id": 125
+}
