@@ -1,0 +1,144 @@
+{
+  "id": "20261211-2228-nwme",
+  "created": "2026-12-11T22:41:34+00:00",
+  "topic": "fruits and vegetables",
+  "title": "Veggie Friends",
+  "tags": [
+    "fruits and veggies",
+    "healthy eating",
+    "kids song",
+    "toddler learning",
+    "veggie friends",
+    "children's music",
+    "educational song",
+    "nursery rhyme"
+  ],
+  "yt_description": "Teach your child about basic fruits and vegetables with our friendly characters. This song introduces three common veggies and encourages healthy eating. Sing along and have fun!\n\n🎵 Veggie Friends\n\nHello\nFriends\nLet's eat\n\nCarrot\nIs orange\nVery sweet\n\nVeggie friends\nAre good\nFor our bodies\n\nVeggie friends\nAre good\nFor our bodies\n\nBye\nFriends\nEat veggies\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #fruitsandveggies #healthyeating #kidssong",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Hello",
+        "Friends",
+        "Let's eat"
+      ],
+      "caption": "APPLE",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [
+        {
+          "kind": "apple",
+          "color": "red"
+        }
+      ],
+      "set": "picnic",
+      "scene": "a sunny picnic with a red apple, a carrot and a banana"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "Carrot",
+        "Is orange",
+        "Very sweet"
+      ],
+      "caption": "CARROT",
+      "cast": [
+        {
+          "name": "Lulu",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "carrot",
+          "color": "orange"
+        }
+      ],
+      "set": "farm",
+      "scene": "a farm with a big orange carrot and a green leafy top"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Veggie friends",
+        "Are good",
+        "For our bodies"
+      ],
+      "caption": "VEGGIES",
+      "cast": [
+        {
+          "name": "Bo",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "apple",
+          "color": "red"
+        },
+        {
+          "kind": "carrot",
+          "color": "orange"
+        }
+      ],
+      "set": "playground",
+      "scene": "a playground with a fruit salad and happy kids playing"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Veggie friends",
+        "Are good",
+        "For our bodies"
+      ],
+      "caption": "HEALTHY",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "jumping"
+        },
+        {
+          "name": "Lulu",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "banana",
+          "color": "yellow"
+        }
+      ],
+      "set": "playground",
+      "scene": "a playground with a fruit salad and happy kids playing"
+    },
+    {
+      "name": "Outro",
+      "seconds": 8.0,
+      "lines": [
+        "Bye",
+        "Friends",
+        "Eat veggies"
+      ],
+      "caption": "YUM",
+      "cast": [
+        {
+          "name": "Bo",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "picnic",
+      "scene": "a sunny picnic with a big smile and a plate of veggies"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAAOAaxx8Hha4jNbcGGcgepFaUiO1ErMAArGwAALsSulIlp6icLH-DuI9BA",
+  "telegram_message_id": 128
+}
