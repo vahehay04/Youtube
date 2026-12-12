@@ -1,0 +1,147 @@
+{
+  "id": "20261212-2105-7so3",
+  "created": "2026-12-12T21:15:48+00:00",
+  "topic": "vehicles and the sounds they make",
+  "title": "Vroom Friends",
+  "tags": [
+    "vehicle sounds",
+    "kids songs",
+    "toddler learning",
+    "vehicles for kids",
+    "fun songs",
+    "children's education",
+    "transportation sounds",
+    "sound effects",
+    "learning songs",
+    "kids music"
+  ],
+  "yt_description": "Learn vehicle sounds with Pip and friends. This fun song teaches children to identify and imitate the sounds of different vehicles. Encourage your child to sing along and make the sounds with Pip and friends.\n\n🎵 Vroom Friends\n\nPip is here\nLet's play\n\nCar goes vroom\nBus goes beep\n\nVehicles, vehicles\nMake some noise\n\nVehicles, vehicles\nMake some noise\n\nBye for now\nPlay again\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #vehiclesounds #kidssongs #toddlerlearning",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Pip is here",
+        "Let's play"
+      ],
+      "caption": "PIP",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "playground"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "Car goes vroom",
+        "Bus goes beep"
+      ],
+      "caption": "VROOM",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "car",
+          "color": "red"
+        },
+        {
+          "kind": "bus",
+          "color": "blue"
+        }
+      ],
+      "set": "playground"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Vehicles, vehicles",
+        "Make some noise"
+      ],
+      "caption": "NOISE",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        },
+        {
+          "name": "Lulu",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "train",
+          "color": "green"
+        }
+      ],
+      "set": "playground"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Vehicles, vehicles",
+        "Make some noise"
+      ],
+      "caption": "SOUNDS",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "jumping"
+        },
+        {
+          "name": "Lulu",
+          "pose": "jumping"
+        },
+        {
+          "name": "Bo",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "boat",
+          "color": "yellow"
+        }
+      ],
+      "set": "playground"
+    },
+    {
+      "name": "Outro",
+      "seconds": 8.0,
+      "lines": [
+        "Bye for now",
+        "Play again"
+      ],
+      "caption": "BYE",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        },
+        {
+          "name": "Lulu",
+          "pose": "waving"
+        },
+        {
+          "name": "Bo",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "playground"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAAOCax25gyvnL_YSGoxWwX-KBHvzAWoAAia8AALsSvFIU3yDBPjMuu49BA",
+  "telegram_message_id": 130
+}
