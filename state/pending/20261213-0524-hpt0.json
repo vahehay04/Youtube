@@ -1,0 +1,112 @@
+{
+  "id": "20261213-0524-hpt0",
+  "created": "2026-12-13T05:34:35+00:00",
+  "topic": "body parts (head, shoulders, hands, feet)",
+  "title": "Body Parts Fun",
+  "tags": [
+    "body parts",
+    "kids song",
+    "educational",
+    "children's music",
+    "learning",
+    "fun",
+    "music for toddlers",
+    "nursery rhyme",
+    "preschool song"
+  ],
+  "yt_description": "Learn the basic body parts with our friendly characters. This song teaches young children to identify and name their head, shoulders, hands, and feet. Encourage your child to sing and dance along!\n\n🎵 Body Parts Fun\n\nHello\nFriends\nLet's play\n\nMy head\nMy shoulders\nMy hands\n\nBody parts\nFun to learn\nEvery day\n\nMy hands\nMy feet\nI can move\n\nBye bye\nFriends\nSee you soon\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #bodyparts #kidssong #educational",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Hello",
+        "Friends",
+        "Let's play"
+      ],
+      "caption": "HEAD",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "playground"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "My head",
+        "My shoulders",
+        "My hands"
+      ],
+      "caption": "SHOULDERS",
+      "cast": [
+        {
+          "name": "Lulu",
+          "pose": "standing"
+        }
+      ],
+      "props": [],
+      "set": "a sunny playground with a big tree and green grass"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Body parts",
+        "Fun to learn",
+        "Every day"
+      ],
+      "caption": "BODY PARTS",
+      "cast": [
+        {
+          "name": "Bo",
+          "pose": "dancing"
+        }
+      ],
+      "props": [],
+      "set": "a colorful playground with blocks and toys"
+    },
+    {
+      "name": "Verse 2",
+      "seconds": 9.0,
+      "lines": [
+        "My hands",
+        "My feet",
+        "I can move"
+      ],
+      "caption": "FEET",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "standing"
+        }
+      ],
+      "props": [],
+      "set": "a big room with a mirror and a ball"
+    },
+    {
+      "name": "Outro",
+      "seconds": 9.0,
+      "lines": [
+        "Bye bye",
+        "Friends",
+        "See you soon"
+      ],
+      "caption": "BODY PARTS",
+      "cast": [
+        {
+          "name": "Lulu",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "playground"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAAODax4ua4bev1zSq1_xyHHO0RR5YWEAAsajAALEUvBIRl3OlmseIys9BA",
+  "telegram_message_id": 131
+}
