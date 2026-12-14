@@ -1,0 +1,144 @@
+{
+  "id": "20261214-0439-f2m4",
+  "created": "2026-12-14T04:49:19+00:00",
+  "topic": "shapes around us (circle, square, triangle, star)",
+  "title": "Find The Shapes",
+  "tags": [
+    "shapes",
+    "circles",
+    "squares",
+    "triangles",
+    "stars",
+    "learning",
+    "kids",
+    "songs",
+    "education",
+    "toddler"
+  ],
+  "yt_description": "Learn about basic shapes with Pip. Recognize circles, squares, triangles, and stars in everyday objects. Sing along and have fun!\n\n🎵 Find The Shapes\n\nHello\nFriends\nLet's Play\n\nCircle\nBall\nRound\n\nFind The Shapes\nEverywhere\nFun To See\n\nSquare\nBlock\nTriangle\n\nFind The Shapes\nEverywhere\nFun To See\nBye Friends\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #shapes #circles #squares",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Hello",
+        "Friends",
+        "Let's Play"
+      ],
+      "caption": "PLAY",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "playground"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "Circle",
+        "Ball",
+        "Round"
+      ],
+      "caption": "CIRCLE",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "ball",
+          "color": "red"
+        }
+      ],
+      "set": "playground with a ball"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Find The Shapes",
+        "Everywhere",
+        "Fun To See"
+      ],
+      "caption": "SHAPES",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "square"
+        },
+        {
+          "kind": "triangle"
+        },
+        {
+          "kind": "star"
+        }
+      ],
+      "set": "a room with shape blocks"
+    },
+    {
+      "name": "Verse 2",
+      "seconds": 9.0,
+      "lines": [
+        "Square",
+        "Block",
+        "Triangle"
+      ],
+      "caption": "TRIANGLE",
+      "cast": [
+        {
+          "name": "Lulu",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "square"
+        },
+        {
+          "kind": "triangle"
+        }
+      ],
+      "set": "a table with shape blocks"
+    },
+    {
+      "name": "Chorus and Outro",
+      "seconds": 9.0,
+      "lines": [
+        "Find The Shapes",
+        "Everywhere",
+        "Fun To See",
+        "Bye Friends"
+      ],
+      "caption": "BYE",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        },
+        {
+          "name": "Lulu",
+          "pose": "waving"
+        }
+      ],
+      "props": [
+        {
+          "kind": "star"
+        }
+      ],
+      "set": "a playground with shape balloons"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAAOFax91T1LgLLjicLLIqf3Thy79TaQAAietAALEUvhIAuQhL3x2ffA9BA",
+  "telegram_message_id": 133
+}
