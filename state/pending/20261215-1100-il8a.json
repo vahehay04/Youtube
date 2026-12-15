@@ -1,0 +1,165 @@
+{
+  "id": "20261215-1100-il8a",
+  "created": "2026-12-15T11:11:33+00:00",
+  "topic": "weather (sun, rain, wind, snow)",
+  "title": "Weather Friends",
+  "tags": [
+    "weather",
+    "sun",
+    "rain",
+    "wind",
+    "snow",
+    "toddlers",
+    "kids song",
+    "learning",
+    "education",
+    "fun"
+  ],
+  "yt_description": "Join Pip and friends as they learn about different types of weather. This song teaches toddlers about sun, rain, wind, and snow in a fun and engaging way.\n\n🎵 Weather Friends\n\nHello\nFriends\nLet's play\n\nSun is shining\nRain is falling\nWind is blowing\n\nWeather, weather\nAll around\nSun, rain, wind\nAnd snow on ground\n\nSnow is falling\nWind is cold\nSun is warm\n\nWeather, weather\nAll around\nSun, rain, wind\nAnd snow on ground\nBye friends\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #weather #sun #rain",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Hello",
+        "Friends",
+        "Let's play"
+      ],
+      "caption": "SUN",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [
+        {
+          "kind": "sun",
+          "color": "yellow"
+        }
+      ],
+      "set": "playground"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "Sun is shining",
+        "Rain is falling",
+        "Wind is blowing"
+      ],
+      "caption": "RAIN",
+      "cast": [
+        {
+          "name": "Lulu",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "cloud",
+          "color": "gray"
+        },
+        {
+          "kind": "umbrella",
+          "color": "red"
+        }
+      ],
+      "set": "rain"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Weather, weather",
+        "All around",
+        "Sun, rain, wind",
+        "And snow on ground"
+      ],
+      "caption": "WEATHER",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        },
+        {
+          "name": "Bo",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "sun",
+          "color": "yellow"
+        },
+        {
+          "kind": "snowflake",
+          "color": "white"
+        }
+      ],
+      "set": "playground"
+    },
+    {
+      "name": "Verse 2",
+      "seconds": 8.0,
+      "lines": [
+        "Snow is falling",
+        "Wind is cold",
+        "Sun is warm"
+      ],
+      "caption": "SNOW",
+      "cast": [
+        {
+          "name": "Lulu",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "snowflake",
+          "color": "white"
+        },
+        {
+          "kind": "cloud",
+          "color": "gray"
+        }
+      ],
+      "set": "snow"
+    },
+    {
+      "name": "Chorus/Outro",
+      "seconds": 10.0,
+      "lines": [
+        "Weather, weather",
+        "All around",
+        "Sun, rain, wind",
+        "And snow on ground",
+        "Bye friends"
+      ],
+      "caption": "WEATHER",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        },
+        {
+          "name": "Bo",
+          "pose": "waving"
+        }
+      ],
+      "props": [
+        {
+          "kind": "sun",
+          "color": "yellow"
+        },
+        {
+          "kind": "umbrella",
+          "color": "red"
+        }
+      ],
+      "set": "playground"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAAOHayEgZHBIjyMrjlVdRBuUVV3biGIAAgasAAJ0owlJ405P0tdAUPQ9BA",
+  "telegram_message_id": 135
+}
