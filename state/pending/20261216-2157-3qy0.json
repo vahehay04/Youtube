@@ -1,0 +1,155 @@
+{
+  "id": "20261216-2157-3qy0",
+  "created": "2026-12-16T22:11:55+00:00",
+  "topic": "sharing toys with friends",
+  "title": "Friends Share",
+  "tags": [
+    "sharing",
+    "friendship",
+    "social skills",
+    "toddlers",
+    "kids songs",
+    "learning",
+    "education",
+    "child development",
+    "positive values"
+  ],
+  "yt_description": "In this song, your child will learn the importance of sharing toys with friends, promoting social skills and friendship. This catchy tune is designed for toddlers to sing along and understand the value of sharing. With simple and repetitive lyrics, your child will have fun learning this valuable lesson.\n\n🎵 Friends Share\n\nHi friends\nLet's play\nTogether now\n\nPip has a ball\nLulu wants to play\nShare the ball\n\nWe share our toys\nWith our friends\nEveryone plays\n\nWe share our toys\nWith our friends\nEveryone plays\n\nBye friends\nSee you soon\nShare again\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #sharing #friendship #socialskills",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Hi friends",
+        "Let's play",
+        "Together now"
+      ],
+      "caption": "FRIENDS",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "playground"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "Pip has a ball",
+        "Lulu wants to play",
+        "Share the ball"
+      ],
+      "caption": "SHARE",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "standing"
+        },
+        {
+          "name": "Lulu",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "ball",
+          "color": "red"
+        }
+      ],
+      "set": "playground"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "We share our toys",
+        "With our friends",
+        "Everyone plays"
+      ],
+      "caption": "SHARE TOYS",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        },
+        {
+          "name": "Lulu",
+          "pose": "dancing"
+        },
+        {
+          "name": "Bo",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "ball",
+          "color": "red"
+        },
+        {
+          "kind": "teddy",
+          "color": "brown"
+        }
+      ],
+      "set": "playground"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "We share our toys",
+        "With our friends",
+        "Everyone plays"
+      ],
+      "caption": "SHARE TOYS",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "jumping"
+        },
+        {
+          "name": "Lulu",
+          "pose": "jumping"
+        },
+        {
+          "name": "Bo",
+          "pose": "jumping"
+        }
+      ],
+      "props": [
+        {
+          "kind": "ball",
+          "color": "red"
+        },
+        {
+          "kind": "teddy",
+          "color": "brown"
+        }
+      ],
+      "set": "playground"
+    },
+    {
+      "name": "Outro",
+      "seconds": 8.0,
+      "lines": [
+        "Bye friends",
+        "See you soon",
+        "Share again"
+      ],
+      "caption": "BYE",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "playground"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAAOLayMMq3Vhy4b91ANtB8oUX5vKZ5gAAoC7AAJ6ORlJgKIRAbnABQU9BA",
+  "telegram_message_id": 139
+}
