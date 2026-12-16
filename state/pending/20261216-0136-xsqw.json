@@ -1,0 +1,146 @@
+{
+  "id": "20261216-0136-xsqw",
+  "created": "2026-12-16T01:44:10+00:00",
+  "topic": "letters A, B, C with words that start with them",
+  "title": "Learn ABC",
+  "tags": [
+    "ABC song",
+    "letters",
+    "toddler learning",
+    "educational song",
+    "children's music",
+    "Pip",
+    "Lulu",
+    "Bo",
+    "learning alphabet",
+    "fun learning"
+  ],
+  "yt_description": "In this fun song, your child will learn about letters A, B, and C with words that start with them. Pip, Lulu, and Bo will sing and dance to help your little one remember these important letters. This song is designed to be catchy and easy to follow, making it perfect for toddlers.\n\n🎵 Learn ABC\n\nHello friends\nLet's learn\n\nA is apple\nB is ball\nC is cat\n\nA, B, C, fun to see\nLetters are fun for you and me\n\nA, B, C, fun to see\nLetters are fun for you and me\n\nBye friends\nSee you soon\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #ABCsong #letters #toddlerlearning",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Hello friends",
+        "Let's learn"
+      ],
+      "caption": "ABC",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [
+        {
+          "kind": "letter",
+          "n": "3"
+        }
+      ],
+      "set": "playground",
+      "scene": "a sunny playground with alphabet blocks"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "A is apple",
+        "B is ball",
+        "C is cat"
+      ],
+      "caption": "A B C",
+      "cast": [
+        {
+          "name": "Lulu",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "apple",
+          "color": "red"
+        },
+        {
+          "kind": "ball",
+          "color": "blue"
+        },
+        {
+          "kind": "cat",
+          "color": "white"
+        }
+      ],
+      "set": "farm",
+      "scene": "a farm with a red apple tree, a blue ball, and a white cat"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "A, B, C, fun to see",
+        "Letters are fun for you and me"
+      ],
+      "caption": "FUN",
+      "cast": [
+        {
+          "name": "Bo",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "letter",
+          "n": "3"
+        }
+      ],
+      "set": "picnic",
+      "scene": "a picnic with alphabet letters on a blanket"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "A, B, C, fun to see",
+        "Letters are fun for you and me"
+      ],
+      "caption": "LEARN",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "jumping"
+        },
+        {
+          "name": "Lulu",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "letter",
+          "n": "3"
+        }
+      ],
+      "set": "playground",
+      "scene": "a sunny playground with alphabet blocks and a slide"
+    },
+    {
+      "name": "Outro",
+      "seconds": 8.0,
+      "lines": [
+        "Bye friends",
+        "See you soon"
+      ],
+      "caption": "BYE",
+      "cast": [
+        {
+          "name": "Bo",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "home",
+      "scene": "a cozy home with a bookshelf and alphabet books"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAAOIayHs6pyfLo8tAAFjtyPCastods4SAALnsQACejkRSYda2XVzrQv8PQQ",
+  "telegram_message_id": 136
+}
