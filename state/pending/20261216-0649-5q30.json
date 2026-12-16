@@ -1,0 +1,168 @@
+{
+  "id": "20261216-0649-5q30",
+  "created": "2026-12-16T07:00:20+00:00",
+  "topic": "bedtime and saying goodnight",
+  "title": "Goodnight Time",
+  "tags": [
+    "bedtime",
+    "goodnight",
+    "sleep",
+    "routine",
+    "friends",
+    "singing",
+    "kids",
+    "learning",
+    "nursery",
+    "rhyme"
+  ],
+  "yt_description": "Help your child learn a bedtime routine with our friendly characters. This song teaches the concept of saying goodnight and going to sleep. Encourage your child to sing along and wave goodnight to their friends.\n\n🎵 Goodnight Time\n\nPip is sleepy\nTime for bed\n\nLulu is tired\nBo is too\n\nGoodnight friends\nSleep tight\nSee you tomorrow\n\nGoodnight friends\nSleep tight\nSee you tomorrow\n\nGoodnight Pip\nGoodnight all\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #bedtime #goodnight #sleep",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Pip is sleepy",
+        "Time for bed"
+      ],
+      "caption": "NIGHT",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [
+        {
+          "kind": "bed",
+          "color": "white"
+        }
+      ],
+      "set": "home",
+      "scene": "a cozy bedroom with a white bed and a moon outside the window"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "Lulu is tired",
+        "Bo is too"
+      ],
+      "caption": "SLEEP",
+      "cast": [
+        {
+          "name": "Lulu",
+          "pose": "standing"
+        },
+        {
+          "name": "Bo",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "moon",
+          "color": "white"
+        }
+      ],
+      "set": "night",
+      "scene": "a dark sky with a white moon and stars"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Goodnight friends",
+        "Sleep tight",
+        "See you tomorrow"
+      ],
+      "caption": "GOODNIGHT",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        },
+        {
+          "name": "Lulu",
+          "pose": "dancing"
+        },
+        {
+          "name": "Bo",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "star",
+          "color": "yellow"
+        }
+      ],
+      "set": "night",
+      "scene": "a starry night sky with three friends dancing"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Goodnight friends",
+        "Sleep tight",
+        "See you tomorrow"
+      ],
+      "caption": "GOODNIGHT",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        },
+        {
+          "name": "Lulu",
+          "pose": "dancing"
+        },
+        {
+          "name": "Bo",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "star",
+          "color": "yellow"
+        }
+      ],
+      "set": "night",
+      "scene": "a starry night sky with three friends dancing"
+    },
+    {
+      "name": "Outro",
+      "seconds": 8.0,
+      "lines": [
+        "Goodnight Pip",
+        "Goodnight all"
+      ],
+      "caption": "SLEEP TIGHT",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        },
+        {
+          "name": "Lulu",
+          "pose": "waving"
+        },
+        {
+          "name": "Bo",
+          "pose": "waving"
+        }
+      ],
+      "props": [
+        {
+          "kind": "bed",
+          "color": "white"
+        }
+      ],
+      "set": "home",
+      "scene": "a cozy bedroom with a white bed and a moon outside the window"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAAOJayI3BHd0bXb-iMB2jv58Wy67CSEAAti0AAJ6ORFJRvs46sD9OBs9BA",
+  "telegram_message_id": 137
+}
