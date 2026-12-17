@@ -1,0 +1,135 @@
+{
+  "id": "20261217-1157-pux5",
+  "created": "2026-12-17T12:07:58+00:00",
+  "topic": "washing hands before eating",
+  "title": "Clean Hands Song",
+  "tags": [
+    "hand washing",
+    "cleanliness",
+    "health",
+    "hygiene",
+    "kids song",
+    "toddler learning",
+    "preschool song",
+    "friendship"
+  ],
+  "yt_description": "Learn to wash hands before eating with Pip and friends. This fun song teaches the importance of clean hands for good health. Sing along and remember to wash those hands!\n\n🎵 Clean Hands Song\n\nHello friends\nLet's eat\nBut first\n\nWe need soap\nAnd water too\n\nClean hands\nEvery time\nBefore we eat\n\nClean hands\nEvery time\nBefore we eat\n\nNow we're clean\nLet's eat friends\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #handwashing #cleanliness #health",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Hello friends",
+        "Let's eat",
+        "But first"
+      ],
+      "caption": "EAT",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "home"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "We need soap",
+        "And water too"
+      ],
+      "caption": "SOAP",
+      "cast": [
+        {
+          "name": "Lulu",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "soap",
+          "color": "blue"
+        }
+      ],
+      "set": "bathroom"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Clean hands",
+        "Every time",
+        "Before we eat"
+      ],
+      "caption": "CLEAN",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        },
+        {
+          "name": "Lulu",
+          "pose": "dancing"
+        }
+      ],
+      "props": [],
+      "set": "playground"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Clean hands",
+        "Every time",
+        "Before we eat"
+      ],
+      "caption": "HANDS",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "jumping"
+        },
+        {
+          "name": "Bo",
+          "pose": "jumping"
+        }
+      ],
+      "props": [],
+      "set": "playground"
+    },
+    {
+      "name": "Outro",
+      "seconds": 8.0,
+      "lines": [
+        "Now we're clean",
+        "Let's eat friends"
+      ],
+      "caption": "YUM",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        },
+        {
+          "name": "Lulu",
+          "pose": "waving"
+        },
+        {
+          "name": "Bo",
+          "pose": "waving"
+        }
+      ],
+      "props": [
+        {
+          "kind": "apple",
+          "color": "red"
+        }
+      ],
+      "set": "picnic"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAAOMayPQnXZa0vlkAAF2WHi6ywPZEZE9AALXowACaH8hST__VQAB5hBAzT0E",
+  "telegram_message_id": 140
+}
