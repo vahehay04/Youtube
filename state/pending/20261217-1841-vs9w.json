@@ -1,0 +1,127 @@
+{
+  "id": "20261217-1841-vs9w",
+  "created": "2026-12-17T18:51:55+00:00",
+  "topic": "body parts (head, shoulders, hands, feet)",
+  "title": "Fun Body Parts",
+  "tags": [
+    "body parts",
+    "kids song",
+    "learning",
+    "toddler education",
+    "children music",
+    "fun song",
+    "educational",
+    "music for kids",
+    "body parts song"
+  ],
+  "yt_description": "Learn about head, shoulders, hands, and feet with Pip. This song teaches young children the basic body parts in a fun and engaging way. Sing along and dance with Pip!\n\n🎵 Fun Body Parts\n\nHi friends\nI'm Pip\nLet's learn\n\nMy head is up\nShoulders too\nHands can clap\n\nBody parts, fun to know\nHead, shoulders, hands, and feet\nLet's move\n\nBody parts, fun to know\nHead, shoulders, hands, and feet\nLet's move\n\nBye friends\nSee you soon\nPip says bye\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #bodyparts #kidssong #learning",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Hi friends",
+        "I'm Pip",
+        "Let's learn"
+      ],
+      "caption": "HEAD",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "playground"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "My head is up",
+        "Shoulders too",
+        "Hands can clap"
+      ],
+      "caption": "HANDS",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "hands",
+          "n": "2"
+        }
+      ],
+      "set": "playground"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Body parts, fun to know",
+        "Head, shoulders, hands, and feet",
+        "Let's move"
+      ],
+      "caption": "BODY PARTS",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "feet",
+          "n": "2"
+        }
+      ],
+      "set": "playground"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Body parts, fun to know",
+        "Head, shoulders, hands, and feet",
+        "Let's move"
+      ],
+      "caption": "BODY PARTS",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "feet",
+          "n": "2"
+        }
+      ],
+      "set": "playground"
+    },
+    {
+      "name": "Outro",
+      "seconds": 8.0,
+      "lines": [
+        "Bye friends",
+        "See you soon",
+        "Pip says bye"
+      ],
+      "caption": "BYE",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "playground"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAAONayQvS0GeMyKmG5CURLLhqeCPhvwAArmnAAJofyFJJdSkcWV6SsA9BA",
+  "telegram_message_id": 141
+}
