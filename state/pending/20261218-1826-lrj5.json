@@ -1,0 +1,146 @@
+{
+  "id": "20261218-1826-lrj5",
+  "created": "2026-12-18T18:36:52+00:00",
+  "topic": "vehicles and the sounds they make",
+  "title": "Vehicles Go",
+  "tags": [
+    "vehicles",
+    "transportation",
+    "sounds",
+    "kids",
+    "toddler",
+    "learning",
+    "education",
+    "music",
+    "song",
+    "Pip"
+  ],
+  "yt_description": "Learn the different sounds of vehicles with Pip. This song teaches toddlers to recognize and imitate the sounds of cars, buses, and trains. It's a fun way to develop their auditory skills and vocabulary.\n\n🎵 Vehicles Go\n\nHi friends\nLet's go\nVroom vroom\n\nCar goes vroom\nBus goes beep\nTrain goes choo\n\nVehicles go\nMaking sounds\nVroom and beep\n\nVehicles go\nMaking sounds\nVroom and beep\n\nBye friends\nSee you\nSoon\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #vehicles #transportation #sounds",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Hi friends",
+        "Let's go",
+        "Vroom vroom"
+      ],
+      "caption": "CAR",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [
+        {
+          "kind": "car",
+          "color": "red"
+        }
+      ],
+      "set": "playground",
+      "scene": "a sunny playground with a red car and a few blocks"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "Car goes vroom",
+        "Bus goes beep",
+        "Train goes choo"
+      ],
+      "caption": "BUS",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "bus",
+          "color": "blue"
+        }
+      ],
+      "set": "playground",
+      "scene": "a sunny playground with a blue bus and a few balls"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Vehicles go",
+        "Making sounds",
+        "Vroom and beep"
+      ],
+      "caption": "TRAIN",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "train",
+          "color": "green"
+        }
+      ],
+      "set": "playground",
+      "scene": "a sunny playground with a green train and a few teddy bears"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Vehicles go",
+        "Making sounds",
+        "Vroom and beep"
+      ],
+      "caption": "VEHICLES",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "car",
+          "color": "red"
+        },
+        {
+          "kind": "bus",
+          "color": "blue"
+        },
+        {
+          "kind": "train",
+          "color": "green"
+        }
+      ],
+      "set": "playground",
+      "scene": "a sunny playground with a red car, a blue bus, and a green train"
+    },
+    {
+      "name": "Outro",
+      "seconds": 8.0,
+      "lines": [
+        "Bye friends",
+        "See you",
+        "Soon"
+      ],
+      "caption": "BYE",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "playground",
+      "scene": "a sunny playground with a few blocks and a ball"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAAOPayV9RAEyKFMJ7bcMZqnTKDfVnDMAAuutAAJofzFJTUWI0igIXzI9BA",
+  "telegram_message_id": 143
+}
