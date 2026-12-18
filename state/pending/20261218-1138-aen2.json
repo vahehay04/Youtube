@@ -1,0 +1,158 @@
+{
+  "id": "20261218-1138-aen2",
+  "created": "2026-12-18T11:49:25+00:00",
+  "topic": "fruits and vegetables",
+  "title": "Fresh Food Friends",
+  "tags": [
+    "fruits",
+    "veggies",
+    "healthy eating",
+    "toddler learning",
+    "kids song",
+    "food education",
+    "nutrition",
+    "children's music",
+    "educational song"
+  ],
+  "yt_description": "Learn about healthy fruits and veggies with Pip and friends. This song teaches toddlers about different types of fresh food. Sing along and have fun!\n\n🎵 Fresh Food Friends\n\nHello\nFriends\nLet's eat\n\nCarrots\nAre orange\nAnd sweet\n\nFresh food\nIs good\nFor me\nAnd you\n\nFresh food\nIs good\nFor me\nAnd you\n\nBye\nFriends\nEat well\n\nBouncy Meadow — Kids Songs with Pip, Lulu & Bo\nAnimation and music created with AI tools, written and reviewed by a human.\n\n#Shorts #KidsSongs #fruits #veggies #healthyeating",
+  "sections": [
+    {
+      "name": "Intro",
+      "seconds": 8.0,
+      "lines": [
+        "Hello",
+        "Friends",
+        "Let's eat"
+      ],
+      "caption": "APPLE",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [
+        {
+          "kind": "apple",
+          "color": "red"
+        }
+      ],
+      "set": "picnic"
+    },
+    {
+      "name": "Verse 1",
+      "seconds": 9.0,
+      "lines": [
+        "Carrots",
+        "Are orange",
+        "And sweet"
+      ],
+      "caption": "CARROT",
+      "cast": [
+        {
+          "name": "Lulu",
+          "pose": "standing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "carrot",
+          "color": "orange"
+        }
+      ],
+      "set": "farm"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Fresh food",
+        "Is good",
+        "For me",
+        "And you"
+      ],
+      "caption": "FRUITS & VEGGIES",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "dancing"
+        },
+        {
+          "name": "Lulu",
+          "pose": "dancing"
+        },
+        {
+          "name": "Bo",
+          "pose": "dancing"
+        }
+      ],
+      "props": [
+        {
+          "kind": "apple",
+          "color": "red"
+        },
+        {
+          "kind": "carrot",
+          "color": "orange"
+        }
+      ],
+      "set": "playground"
+    },
+    {
+      "name": "Chorus",
+      "seconds": 10.0,
+      "lines": [
+        "Fresh food",
+        "Is good",
+        "For me",
+        "And you"
+      ],
+      "caption": "FRUITS & VEGGIES",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "jumping"
+        },
+        {
+          "name": "Lulu",
+          "pose": "jumping"
+        },
+        {
+          "name": "Bo",
+          "pose": "jumping"
+        }
+      ],
+      "props": [
+        {
+          "kind": "apple",
+          "color": "red"
+        },
+        {
+          "kind": "carrot",
+          "color": "orange"
+        }
+      ],
+      "set": "playground"
+    },
+    {
+      "name": "Outro",
+      "seconds": 8.0,
+      "lines": [
+        "Bye",
+        "Friends",
+        "Eat well"
+      ],
+      "caption": "YUM",
+      "cast": [
+        {
+          "name": "Pip",
+          "pose": "waving"
+        }
+      ],
+      "props": [],
+      "set": "picnic"
+    }
+  ],
+  "telegram_file_id": "BAACAgIAAxkDAAOOayUdxGPBtDbF9l_f36Vj6Nw8JG4AAmGmAAJofylJWu2QZYarXm09BA",
+  "telegram_message_id": 142
+}
